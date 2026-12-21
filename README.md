@@ -4,8 +4,8 @@ An interactive page that compares every upscaler, quality level and DLSS model i
 
 | | |
 |---|---|
-| **Game** | Granblue Fantasy: Relink (Steam, current build as of December 2026) |
-| **Mod version** | Images from the development build that follows 20.3 |
+| **Game** | Granblue Fantasy: Relink (Steam, build 26700131) |
+| **Mod version** | 20.4 (release build, before publication) |
 | **Status** | Maintained |
 | **Author** | convoyflare |
 | **Download** | [Nexus Mods page](https://www.nexusmods.com/granbluefantasyrelink/mods/909) |
@@ -16,7 +16,7 @@ An interactive page that compares every upscaler, quality level and DLSS model i
 
 **Open the page:** https://convoyflare.github.io/gbf-relink-upscaler-compare/
 
-- 45 screenshots of the same moment in the game, one per setting: the game's own anti-aliasing (TAA) and upscaling, NVIDIA DLSS at every quality level with each of its six model presets, AMD FSR and Intel XeSS at every level.
+- 45 screenshots of the same moment in the game, one per setting: the game's own anti-aliasing (TAA) and upscaling, NVIDIA DLSS at every quality level with each of its six model presets, AMD FSR 3.1.6 (AMD's runtime, what the mod uses on Windows on this card) and Intel XeSS 2 at every level.
 - Pick any two, drag the divider between them, zoom in to the pixel. The arrow keys and the Play button step through every setting.
 - The mod itself, its source code and its documentation are in [gbf-relink-upscaler](https://github.com/convoyflare/gbf-relink-upscaler).
 
@@ -26,8 +26,8 @@ An interactive page that compares every upscaler, quality level and DLSS model i
 |---|---|
 | Game TAA | native, and the game's own upscaling at 67, 58, 50 and 33 % |
 | NVIDIA DLSS | DLAA, Quality, Balanced, Performance, Ultra Performance, each with CNN E and F, Transformer K and J, Transformer 2 M and L |
-| AMD FSR 3.1.4 (built in) | Native AA, Quality, Balanced, Performance, Ultra Performance |
-| Intel XeSS 2 | Native AA, Ultra Quality, Quality, Balanced, Ultra Performance |
+| AMD FSR 3.1.6 (AMD's runtime) | Native AA, Quality, Balanced, Performance, Ultra Performance |
+| Intel XeSS 2 (2.0.2) | Native AA, Ultra Quality, Quality, Balanced, Ultra Performance (the names the mod's menu uses) |
 
 ## Requirements
 
@@ -48,7 +48,11 @@ Not applicable.
 - **Tested on:** the page was checked in one Chromium-based browser on Windows 11. Anything not listed is untested.
 - **Conflicts with:** not applicable.
 - **Game updates:** not applicable; the images show the game as it was when they were captured.
-- **Capture:** all images were taken on one PC (Windows 11, NVIDIA GeForce RTX 5070 Ti, 3840 x 2160) in Seedhollow, in the game's Photo Mode, with the mod's Ctrl+F8 key. DLSS sharpening off, the mod's texture detail fix (mip bias) on, the game's own texture filtering. The images are WebP at quality 90, so the finest detail is slightly softer than on screen.
+- **Capture:** all 45 images were taken in one run of 2 minutes 42 seconds on one PC (Windows 11, NVIDIA GeForce RTX 5070 Ti, driver 621.01, 3840 x 2160), in Seedhollow, in the game's Photo Mode, with the mod's Ctrl+F8 key. The mod's camera check found no movement between the images. DLSS and XeSS sharpening off, the mod's texture detail fix (mip bias) on, the game's own texture filtering. The images are WebP at quality 90, so the finest detail is slightly softer than on screen.
+- **What ran for each image** comes from the list the mod writes during the capture (`all__index.txt`): the render size, and the upscaler's own report of its model and preset, FSR version and XeSS setting. Every DLSS image ran the preset in its name. The NVIDIA app's DLSS override was off (the driver reported none).
+- **Render sizes** shown on the page are those reported values, not calculations. The game's own upscaling uses whole percentages, so its sizes differ a little from the upscalers' (for example 2572 x 1446 at 67 %, against 2560 x 1440 for DLSS Quality).
+- **FSR:** AMD's runtime offered FSR 3.1.6 on this NVIDIA card. FSR 4 needs a supported Radeon card and is not shown. Steam Deck and Linux use the mod's built-in FSR 3.1.4, which is not shown either.
+- **XeSS level names** are the ones the mod's menu uses. Intel's library picks its own internal setting from the render size: it reported "Balanced" for both the menu's Quality (58.8 %) and Balanced (50 %).
 
 ## Support
 
