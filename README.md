@@ -1,0 +1,100 @@
+# Relink Upscaler: comparison images
+
+An interactive page that compares every upscaler, quality level and DLSS model in Relink Upscaler, the DLSS / FSR / XeSS mod for Granblue Fantasy: Relink.
+
+| | |
+|---|---|
+| **Game** | Granblue Fantasy: Relink (Steam, current build as of December 2026) |
+| **Mod version** | Images from the development build that follows 20.3 |
+| **Status** | Maintained |
+| **Author** | convoyflare |
+| **Download** | [Nexus Mods page](https://www.nexusmods.com/granbluefantasyrelink/mods/909) |
+
+> **Unofficial fan project.** This repository contains no original game files or executables. You need your own legitimate copy of the game.
+
+## Overview
+
+**Open the page:** https://convoyflare.github.io/gbf-relink-upscaler-compare/
+
+- 45 screenshots of the same moment in the game, one per setting: the game's own anti-aliasing (TAA) and upscaling, NVIDIA DLSS at every quality level with each of its six model presets, AMD FSR and Intel XeSS at every level.
+- Pick any two, drag the divider between them, zoom in to the pixel. The arrow keys and the Play button step through every setting.
+- The mod itself, its source code and its documentation are in [gbf-relink-upscaler](https://github.com/convoyflare/gbf-relink-upscaler).
+
+## Versions and features
+
+| Setting | Images |
+|---|---|
+| Game TAA | native, and the game's own upscaling at 67, 58, 50 and 33 % |
+| NVIDIA DLSS | DLAA, Quality, Balanced, Performance, Ultra Performance, each with CNN E and F, Transformer K and J, Transformer 2 M and L |
+| AMD FSR 3.1.4 (built in) | Native AA, Quality, Balanced, Performance, Ultra Performance |
+| Intel XeSS 2 | Native AA, Ultra Quality, Quality, Balanced, Ultra Performance |
+
+## Requirements
+
+- A current web browser. The images are about 1 MB each and load as you pick them.
+
+## Installation
+
+Not applicable: this is a web page. Open the link above.
+
+**Steam Deck / Linux:** the page works in any current browser. Not tested.
+
+## Uninstallation
+
+Not applicable.
+
+## Compatibility and known limitations
+
+- **Tested on:** the page was checked in one Chromium-based browser on Windows 11. Anything not listed is untested.
+- **Conflicts with:** not applicable.
+- **Game updates:** not applicable; the images show the game as it was when they were captured.
+- **Capture:** all images were taken on one PC (Windows 11, NVIDIA GeForce RTX 5070 Ti, 3840 x 2160) in Seedhollow, in the game's Photo Mode, with the mod's Ctrl+F8 key. DLSS sharpening off, the mod's texture detail fix (mip bias) on, the game's own texture filtering. The images are WebP at quality 90, so the finest detail is slightly softer than on screen.
+
+## Support
+
+This page is provided as is. Fixes are made when time allows. Updates for future game patches are not guaranteed.
+
+Report problems on the [Nexus Mods page](https://www.nexusmods.com/granbluefantasyrelink/mods/909). Say which browser you use and what you saw. GitHub issues are not monitored.
+
+## How this was made
+
+**AI-assisted.** The page and the script that builds it were written with an AI coding assistant (Claude, Anthropic). It was directed, reviewed and tested by convoyflare. The screenshots come straight from the game through the mod; they are not edited.
+
+## Building from source
+
+The page is built by `tools/compare_viewer.py` in the [mod's repository](https://github.com/convoyflare/gbf-relink-upscaler) (Python 3 with Pillow) from the PNG files the mod's Ctrl+F8 key writes into `relink_shots` in your game folder:
+
+1. In the game, open Photo Mode (Esc, then Tab), frame the view, and press Ctrl+F8. Wait about 3 minutes.
+2. Run `python tools/compare_viewer.py "<game folder>\relink_shots" <output folder>`.
+
+The tools read your own installed game's output and never ship its files.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `index.html` | the comparison page |
+| `img/` | the 45 screenshots (WebP) |
+| `.nojekyll` | serve the files as they are on GitHub Pages |
+
+## License
+
+© 2026 convoyflare. The mod's own code and text is released under the [MIT License](LICENSE.txt): you may use, change and share it, **as long as the copyright notice and credit to convoyflare are kept**. Every convoyflare project uses MIT.
+
+The license covers only convoyflare's own work. Game content and third-party components stay under their owners' terms. The screenshots show Granblue Fantasy: Relink and remain subject to its owners' rights.
+
+## Credits
+
+- NVIDIA DLSS (NVIDIA Corporation), AMD FidelityFX Super Resolution (Advanced Micro Devices), Intel XeSS (Intel Corporation), as used by the mod.
+- [Pillow](https://python-pillow.org/) for the image conversion.
+
+## Legal notice
+
+Granblue Fantasy: Relink and all related content belong to Cygames, Inc. and its licensors. NVIDIA and DLSS are trademarks of NVIDIA Corporation; AMD, FidelityFX and FSR are trademarks of Advanced Micro Devices, Inc.; Intel and XeSS are trademarks of Intel Corporation. This is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by Cygames, NVIDIA, AMD or Intel.
+
+- It contains no original game files or executables, only screenshots of the game captured by convoyflare.
+- This mod is free. convoyflare does not sell it or accept payment for it.
+- It is provided as is, without warranty of any kind, and convoyflare is not liable for any claim or damage arising from its use. Use it at your own risk.
+- If a rights holder asks for its removal, it will be taken down. Rights holders can make contact through the [Nexus Mods page](https://www.nexusmods.com/granbluefantasyrelink/mods/909).
+
+**Official sources:** this GitHub repository and the [Nexus Mods page](https://www.nexusmods.com/granbluefantasyrelink/mods/909) are the only official sources. Copies published anywhere else are not by convoyflare.
