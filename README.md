@@ -52,7 +52,7 @@ Not applicable.
 - **What ran for each image** comes from the list the mod writes during the capture (`all__index.txt`): the render size, and the upscaler's own report of its model and preset, FSR version and XeSS setting. Every DLSS image ran the preset in its name. The NVIDIA app's DLSS override was off (the driver reported none).
 - **Render sizes** shown on the page are those reported values, not calculations. The game's own upscaling uses whole percentages, so its sizes differ a little from the upscalers' (for example 2572 x 1446 at 67 %, against 2560 x 1440 for DLSS Quality).
 - **FSR:** AMD's runtime offered FSR 3.1.6 on this NVIDIA card. FSR 4 needs a supported Radeon card and is not shown. Steam Deck and Linux use the mod's built-in FSR 3.1.4, which is not shown either.
-- **XeSS level names** are the ones the mod's menu uses. Intel's library picks its own internal setting from the render size: it reported "Balanced" for both the menu's Quality (58.8 %) and Balanced (50 %).
+- **XeSS level names** are the ones the mod's menu uses; each XeSS image also shows the setting Intel's library actually ran. For the menu's Quality (2258 x 1270) that was "Balanced": Intel's minimum input for its Quality setting at 4K is 2259 x 1271, and the mod (v20.4) rounded the render size down to an even number, one pixel short. The next mod version rounds XeSS sizes up, so that level runs Intel's Quality.
 
 ## Support
 
