@@ -66,10 +66,11 @@ Report problems on the [Nexus Mods page](https://www.nexusmods.com/granbluefanta
 
 ## Building from source
 
-The page is built by `tools/compare_viewer.py` in the [mod's repository](https://github.com/convoyflare/gbf-relink-upscaler) (Python 3 with Pillow) from the PNG files the mod's Ctrl+F8 key writes into `relink_shots` in your game folder:
+The page is built by `tools/compare_viewer.py` in the [mod's repository](https://github.com/convoyflare/gbf-relink-upscaler) (Python 3 with Pillow) from the PNG files the mod's screenshot key writes into `relink_shots` in your game folder:
 
-1. In the game, open Photo Mode (Esc, then Tab), frame the view, and press Ctrl+F8. Wait about 3 minutes.
-2. Run `python tools/compare_viewer.py "<game folder>\relink_shots" <output folder>`.
+1. In the mod's menu, choose a **Screenshot key** on the Menu / Language tab (up to v22.0 it is always F8).
+2. In the game, open Photo Mode (Esc, then Tab), frame the view, and press Ctrl and that key. Wait about 3 minutes.
+3. Run `python tools/compare_viewer.py "<game folder>\relink_shots" <output folder>`.
 
 The tools read your own installed game's output and never ship its files.
 
